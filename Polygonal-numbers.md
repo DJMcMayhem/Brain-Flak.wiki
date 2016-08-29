@@ -4,7 +4,7 @@
 
 #Square a number
 
-   ({({})({}[()])}{})
+    ({({})({}[()])}{})
 
 #Pentagon a number
 
