@@ -1,11 +1,11 @@
-#Triangle a number
+##Triangle a number
 
     ({({}[()])}{})
 
-#Square a number
+##Square a number
 
     ({({})({}[()])}{})
 
-#Pentagon a number
+##Pentagon a number
 
     ({({})({}[()])({})}{})
