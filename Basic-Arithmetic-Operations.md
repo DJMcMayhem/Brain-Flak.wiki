@@ -18,6 +18,13 @@
 
     ({}<>)<>({<({}[()])><>({})<>}{})<>{}<>
 
+or
+
+    ({<({}[()]<(({})<>)><>)><>{}<>}{}<{}>)
+
+(courtesy of Stack Exchange user [Martin Ender](http://codegolf.stackexchange.com/users/8478/martin-ender))
+
+
 ##Multiplication
 
     ([({})])<>((<(())>))<>{({}<({}()<(([{}])<>)>)<>>)<>({}<>)}{}{}<>{}{}{({}<>{})<>{}}{(<><>)}{}{}<>
