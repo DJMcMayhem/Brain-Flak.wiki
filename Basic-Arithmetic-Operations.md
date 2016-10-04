@@ -39,4 +39,6 @@ or
 
 ##Modulo (Positive only)
 
-    (<({}<>)>)<>{({}[()])<>(({}()[({})])){{}(<({}({}))>)}{}<>}{}<>({}<{}><>)
+    ({}(<()>)){({}[()]<(({}()[({})])){{}(<({}({}))>)}{}>)}({}{}<{}>)
+
+(curtesy of Stack Exchange user [Dennis](http://codegolf.stackexchange.com/users/12012/dennis))
