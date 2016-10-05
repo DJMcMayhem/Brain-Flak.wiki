@@ -16,13 +16,9 @@
 
 ##Multiplication (Positive only)
 
-    ({}<>)<>({<({}[()])><>({})<>}{})<>{}<>
+    ({}<>)({<({}[()])><>({})<>}{}<><{}>)
 
-or
-
-    ({<({}[()]<(({})<>)><>)><>{}<>}{}<{}>)
-
-(courtesy of Stack Exchange user [Martin Ender](http://codegolf.stackexchange.com/users/8478/martin-ender))
+(courtesy of Stack Exchange user [MegaTom](http://codegolf.stackexchange.com/users/31203/megatom))
 
 
 ##Multiplication
