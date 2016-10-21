@@ -1,6 +1,6 @@
 ##Triangle a number
 
-    (({}){({}[()])}{})
+    ({()({}[()])}{})
 
 ##Square a number
 
