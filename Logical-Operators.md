@@ -10,7 +10,7 @@ All these operations are Stack clean
 
     ({}<(())>){((<{}{}>))}{}
 
-##Binary logical opertions
+##Binary logical operations
 
 ###And
 
