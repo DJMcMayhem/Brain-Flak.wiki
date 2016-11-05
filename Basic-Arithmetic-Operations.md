@@ -35,9 +35,9 @@
 
 ##Modulo (Positive only)
 
-    ({}(<()>)){({}[()]<(({}()[({})])){{}(<({}({}))>)}{}>)}({}{}<{}>)
+    ({}(<>))<>{(({})){({}[()])<>}{}}{}<>([{}()]{})
 
-(courtesy of Stack Exchange user [Dennis](http://codegolf.stackexchange.com/users/12012/dennis))
+(courtesy of Stack Exchange user [feersum](http://codegolf.stackexchange.com/users/30688/feersum))
 
 ##Factorial
 
