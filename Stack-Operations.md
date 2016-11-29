@@ -1,8 +1,6 @@
 ##Top Swap
 Swaps the top two elements in place
 
-*Proven Optimal*
-
 ###With switch
 
     ({}<({}<>)>)<>({}<>)
