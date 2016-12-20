@@ -8,9 +8,9 @@
 
 ##Less than Zero
 
-    ([({}<(())>)](<>)){({}())<>}{}
+    ([({}<(())>)](<>)){({}())<>}{}{((<{}{}>))<>}{}<>{}
 
-(Courtesy of StackExchange user [Riley](http://codegolf.stackexchange.com/users/57100/riley))
+(Courtesy of StackExchange user [MegaTom](http://codegolf.stackexchange.com/users/31203/megatom))
 
 ##Addition
 
