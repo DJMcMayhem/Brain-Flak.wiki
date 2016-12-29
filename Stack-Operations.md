@@ -15,7 +15,7 @@ Swaps the top two elements in place
 
 Put the top element at the bottom of the stack
 
-    ({}<([]<([]){{}({}<>)<>([])}{}<>>)<>>)<>{({}[()]<({}<>)<>>)}{}<>
+    ({}<(([])<{{}({}<>)<>([])}{}<>>)<>>)<>{({}[()]<({}<>)<>>)}{}<>
 
 ##Stack Reverse
 Reverses the stack down to a depth of `n`
