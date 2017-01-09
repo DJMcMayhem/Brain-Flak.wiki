@@ -29,7 +29,9 @@
 
 ##Multiplication
 
-    ([({})])<>((<(())>))<>{({}<({}()<(([{}])<>)>)<>>)<>({}<>)}{}{}<>{}{}{({}<>{})<>{}}{(<><>)}{}{}<>
+    ([({}<([({}(<()>))<>](<()>))<>>)<>]){({}[()]<(({})<({}{})>)>)<>}{}{}<>{}{}{}<>
+
+(courtesy of Stack Exchange user [Riley](http://codegolf.stackexchange.com/users/57100/riley))
 
 ##Integer Division (Positive only)
 
