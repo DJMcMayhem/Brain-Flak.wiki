@@ -6,11 +6,6 @@
 
     ({}[{}](<()>)){{}{}(<(())>)}{}
 
-##Greater than or Equal to Zero
-
-    ([({}<(())>)](<>)){({}())<>}{}{((<{}{}>))<>}{}<>{}
-
-(Courtesy of StackExchange user [MegaTom](http://codegolf.stackexchange.com/users/31203/megatom))
 
 ##Addition
 
