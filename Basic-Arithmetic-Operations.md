@@ -19,8 +19,6 @@
 
     {({}[()]<(({})<>{})><>)}{}{}<>
 
-(courtesy of Stack Exchange user [MegaTom](http://codegolf.stackexchange.com/users/31203/megatom))
-
 
 ##Multiplication
 
