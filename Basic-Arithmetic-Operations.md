@@ -41,6 +41,10 @@
 
 (courtesy of Stack Exchange user [feersum](http://codegolf.stackexchange.com/users/30688/feersum))
 
+## Absolute value
+
+    (([(({}))]<>)){({}())<>}{}{}<>{}
+
 ##Factorial
 
     ({}<(())>){(({}<>)[()]<({<({}[()])><>({})<>}{}<><{}>)>)}{}
