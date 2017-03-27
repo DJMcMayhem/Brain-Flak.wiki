@@ -4,34 +4,34 @@ This is a list of stack clean logical operators.  These operators assume two val
 
 All these operations are Stack clean
 
-##Unary logical operations
+## Unary logical operations
 
-###Not
+### Not
 
     ({}<(())>){((<{}{}>))}{}
 
-##Binary logical operations
+## Binary logical operations
 
-###And
+### And
 
     (({})){(<{}{}(({}))>)}{}({}<{}>)
 
-###Nand
+### Nand
 
     (({})){(<{}{}(({}))>)}{}({}<{}(())>){((<{}{}>))}{}
 
-###Or
+### Or
 
     {(<({}<{}>)>)}{}
 
-###Nor
+### Nor
 
     {(<({}<{}>)>)}{}({}<(())>){((<{}{}>))}{}
 
-###Xor
+### Xor
 
     {{}({}<(())>){((<{}{}>))}}{}
 
-###Xnor
+### Xnor
 
     ({}<(())>){((<{}{}>))}{}{{}({}<(())>){((<{}{}>))}}{}
