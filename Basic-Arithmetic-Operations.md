@@ -1,41 +1,41 @@
-##Equals
+## Equals
 
     ({}[{}]<(())>){((<{}{}>))}{}
 
-##Not Equals
+## Not Equals
 
     ({}[{}](<()>)){{}{}(<(())>)}{}
 
 
-##Addition
+## Addition
 
     ({}{})
 
-##Subtraction
+## Subtraction
 
     ([{}]{})
 
-##Multiplication (Positive only)
+## Multiplication (Positive only)
  		 
     ({}<>)({<({}[()])><>({})<>}{}<><{}>)
  		 
  (courtesy of Stack Exchange user [MegaTom](http://codegolf.stackexchange.com/users/31203/megatom))
 
-##Multiplication
+## Multiplication
 
     ([({}<([({}(<()>))<>](<()>))<>>)<>]){({}[()]<(({})<({}{})>)>)<>}{}{}<>{}{}{}<>
 
 (courtesy of Stack Exchange user [Riley](http://codegolf.stackexchange.com/users/57100/riley))
 
-##Integer Division (Positive only)
+## Integer Division (Positive only)
 
     ({}(<>))<>([()]{()<(({})){({}[()])<>}{}>}{}<><{}{}>)
 
-##Integer Division
+## Integer Division
 
     (()()){({}[()]<([([({})](<()>))](<>())){({}())<>}{}<>{}{}<>(({})){{}{}<>(<(())>)}{}(({})<>)<>{(<{}([{}])>)}{}({}<>)<>({}<><({}<>)>)>)}{}({}(<>))<>([()]{()<(({})){({}[()])<>}{}>}{}<><{}{}>)<>(({}{}[(())])){{}{}(((<{}>)))}{}{}{(<{}<>([{}])><>)}{}<>
 
-##Modulo (Positive only)
+## Modulo (Positive only)
 
     ({}(<>))<>{(({})){({}[()])<>}{}}{}<>([{}()]{})
 
@@ -45,7 +45,7 @@
 
     (([(({}))]<>)){({}())<>}{}{}<>{}
 
-##Factorial
+## Factorial
 
     ({}<(())>){(({}<>)[()]<({<({}[()])><>({})<>}{}<><{}>)>)}{}
 
