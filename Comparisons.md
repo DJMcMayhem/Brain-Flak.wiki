@@ -10,7 +10,7 @@
 
     ([({}<(())>)](<>))({({}())<>}{}())<>{}{}<>{({}<({}<>)>[()])}{}
 
-**Courtesy of [Riley]**
+*Courtesy of [Riley]*
 
 ## Greater than or equal to zero
 
