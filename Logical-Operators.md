@@ -38,10 +38,10 @@ All these operations are Stack clean
 
 ### Xor
 
-    {{}({}<(())>){((<{}{}>))}}{}
+    ({()<{}>{[()](<{}>)}}{}{})
 
 ### Xnor
 
-    ({}<(())>){((<{}{}>))}{}{{}({}<(())>){((<{}{}>))}}{}
+    ([{}]{})((){[()](<{}>)}{})
 
 [Megatom]: https://codegolf.stackexchange.com/u/31203
