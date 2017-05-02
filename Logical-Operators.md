@@ -42,6 +42,6 @@ All these operations are Stack clean
 
 ### Xnor
 
-    ([{}]{})((){[()](<{}>)}{})
+    ((){[()]<{}>{()(<{}>)}}{}{})
 
 [Megatom]: https://codegolf.stackexchange.com/u/31203
