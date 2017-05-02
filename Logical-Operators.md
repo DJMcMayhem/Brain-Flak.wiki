@@ -8,17 +8,23 @@ All these operations are Stack clean
 
 ### Not
 
-    ({}<(())>){((<{}{}>))}{}
+    ((){[()](<{}>)}{})
+
+*Curtesy of [Megatom]*
 
 ## Binary logical operations
 
 ### And
 
-    (({})){(<{}{}(({}))>)}{}({}<{}>)
+    ({<{}>{}((<()>))}<{}{}>)
+
+*Curtesy of [Megatom]*
 
 ### Nand
 
-    (({})){(<{}{}(({}))>)}{}({}<{}(())>){((<{}{}>))}{}
+    ((){<{}>{[()](<{}>)}({})}<{}{}>)
+
+*Curtesy of [Megatom]*
 
 ### Or
 
@@ -26,7 +32,9 @@ All these operations are Stack clean
 
 ### Nor
 
-    {(<({}<{}>)>)}{}({}<(())>){((<{}{}>))}{}
+    (()[{((<{}{}>))()}{}{()(<{}>)}]{})
+
+*Curtesy of [Megatom]*
 
 ### Xor
 
@@ -35,3 +43,5 @@ All these operations are Stack clean
 ### Xnor
 
     ({}<(())>){((<{}{}>))}{}{{}({}<(())>){((<{}{}>))}}{}
+
+[Megatom]: https://codegolf.stackexchange.com/u/31203
