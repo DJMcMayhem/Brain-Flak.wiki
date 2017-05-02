@@ -10,7 +10,7 @@ All these operations are Stack clean
 
     ((){[()](<{}>)}{})
 
-*Curtesy of [Megatom]*
+*Courtesy of [Megatom]*
 
 ## Binary logical operations
 
@@ -18,13 +18,13 @@ All these operations are Stack clean
 
     ({<{}>{}((<()>))}<{}{}>)
 
-*Curtesy of [Megatom]*
+*Courtesy of [Megatom]*
 
 ### Nand
 
     ((){<{}>{[()](<{}>)}({})}<{}{}>)
 
-*Curtesy of [Megatom]*
+*Courtesy of [Megatom]*
 
 ### Or
 
@@ -34,7 +34,7 @@ All these operations are Stack clean
 
     (()[{((<{}{}>))()}{}{()(<{}>)}]{})
 
-*Curtesy of [Megatom]*
+*Courtesy of [Megatom]*
 
 ### Xor
 
