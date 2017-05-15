@@ -13,5 +13,6 @@ _A minimalist esolang designed to be painful to use_
 <li><a href="Comparisons">2.3&emsp;Comparisons</a></li>
 <li><a href="Stack-Operations">2.4&emsp;Stack Operations</a></li>
 <li><a href="Polygonal-Numbers">2.5&emsp;Polygonal Numbers</a></li>
+<li><a href="Control Flow">2.6&emsp;Control Flow</a></li>
 </ul></li>
 </ul>
