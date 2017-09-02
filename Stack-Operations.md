@@ -3,6 +3,11 @@ Swaps the top two elements in place
 
     (({}({}))[({}[{}])])
 
+### Small Roll
+Rolls the top 3 elements `a,b,c,.. -> c,a,b,..`
+
+    (({}(({}({}))[({}[{}])]))[({}[{}])])
+
 ### Roll
 
 Put the top element at the bottom of the stack
