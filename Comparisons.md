@@ -6,7 +6,7 @@
 
     ({}[{}])({(<{}>)()}{})
 
-*Courtesy of [H.PWiz]
+*Courtesy of [H.PWiz]*
 
 ## Less than Zero
 
