@@ -4,7 +4,9 @@
 
 ## Not Equals
 
-    ({}[{}](<()>)){{}{}(<(())>)}{}
+    ({}[{}])({(<{}>)()}{})
+
+*Courtesy of [H.PWiz]
 
 ## Less than Zero
 
@@ -20,3 +22,4 @@
 
 [Riley]: https://codegolf.stackexchange.com/u/57100
 [MegaTom]: https://codegolf.stackexchange.com/u/31203
+[H.PWiz]: https://codegolf.stackexchange.com/u/71256
