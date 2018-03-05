@@ -1,12 +1,16 @@
 ## Equals
 
-    ([{}]{})((){[()](<{}>)}{})
+    ({}[{}])((){[()](<{}>)}{})
 
 ## Not Equals
 
     ({}[{}])({(<{}>)()}{})
 
 *Courtesy of [H.PWiz]*
+
+To get an equals or not equals that doesn't destroy the values it is comparing use `(({}[({})])<({}({}))>)` instead of `({}[{}])`.
+
+---
 
 ## Less than Zero
 
